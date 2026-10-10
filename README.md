@@ -1,5 +1,5 @@
 # 💫 About Me:
-Linux User - NixOS<br>(trying) to learn networking<br>Currently learning Haskell & C++<br>Absolutely zero budget<br>
+Linux User - NixOS<br>(trying) to learn networking<br>Currently learning Rust and Zig<br>Absolutely zero budget<br>
 
 # 💻 Tech Stack:
 ![C++](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Nix](https://img.shields.io/badge/NIX-5277C3.svg?style=for-the-badge&logo=NixOS&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
